@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Зоостудия Тутси - груминг в Красногорске (Опалиха)</title>
+<meta name="description" content="Груминг для собак и кошек в Красногорске, мкр. Опалиха, ул. Мира, 23. Комплексные стрижки, экспресс-линька, когти и уши. Ежедневно 10:00-20:00. Рейтинг 5,0 на Яндекс.Картах.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%274%27 fill=%27%234a6b4f%27/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --c-canvas: #f3f0e7; --c-surface: #fffdf6; --c-ink: #2e2b22; --c-ink-soft: #6f6a58; --c-accent: #4a6b4f; --c-accent-ink: #ffffff; --c-accent-deep: #37523c; --f-display: "Cormorant Garamond", Georgia, serif; --f-text: "PT Sans", "Segoe UI", system-ui, sans-serif; --h1k: 0.92; }
+</style>
+<style>
+/* Стиль «Природный»: спокойная бежево-зелёная палитра, антиква для заголовков.
+   Главная деталь - онлайн-запись на первом экране и живое «сообщение-превью», которое уходит владельцу в мессенджер. */
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --hair: color-mix(in srgb, var(--c-ink) 16%, transparent);
+  --tint: color-mix(in srgb, var(--c-accent) 9%, var(--c-surface));
+  --wrap: 1200px; --gut: clamp(16px, 4vw, 48px);
+  --r: 10px;
+  --shadow: 0 18px 46px -18px color-mix(in srgb, #3a4a2e 45%, transparent);
+}
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; background: var(--c-canvas); color: var(--c-ink); font: 400 17px/1.55 var(--f-text); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; line-height: 1.14; margin: 0; letter-spacing: 0; text-wrap: balance; }
+p { margin: 0; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 3px; border-radius: 4px; }
+
+.s-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 1.4em; border-radius: 8px;
+  background: var(--c-accent); color: var(--c-accent-ink); font: 700 .95rem/1.1 var(--f-text); text-decoration: none; border: 1px solid var(--c-accent);
+  text-align: center; transition: background-color .2s ease, transform .2s ease; cursor: pointer; }
+.s-btn:hover { background: var(--c-accent-deep); }
+.s-btn:active { transform: translateY(1px); }
+.s-btn--sm { min-height: 40px; padding: 0 1.1em; font-size: .85rem; }
+.s-btn--ghost { background: transparent; color: var(--c-ink); border-color: var(--hair); font-weight: 700; }
+.s-btn--ghost:hover { background: var(--tint); }
+.s-btn--wide { flex: 1; }
+
+/* шапка */
+.s-bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 10px var(--gut); background: color-mix(in srgb, var(--c-canvas) 88%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.s-bar.is-scrolled { box-shadow: 0 1px 0 var(--hair); }
+.s-bar__brand { font: 700 1.05rem/1 var(--f-display); text-decoration: none; display: inline-flex; align-items: center; gap: .6em; min-height: 44px; white-space: nowrap; min-width: 0; }
+.s-bar__brand i { width: .72em; height: .72em; border-radius: 3px; background: var(--c-accent); transform: rotate(45deg); }
+.s-bar__right { display: flex; align-items: center; gap: 16px; }
+.s-bar__tel { text-decoration: none; font-weight: 700; font-size: .95rem; font-variant-numeric: tabular-nums; }
+
+main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
+
+/* первый экран: текст слева, виджет справа, фото ниши - приглушённым фоном */
+.s-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: clamp(28px, 5vw, 64px); align-items: start;
+  padding: clamp(32px, 6vw, 72px) 0 clamp(40px, 6vw, 72px); isolation: isolate; }
+.s-hero__bg { position: absolute; z-index: -1; margin: 0; top: 0; left: calc(50% - 50vw); width: 100vw; height: min(78%, 620px); overflow: hidden; }
+.s-hero__bg img { width: 100%; height: 100%; object-fit: cover; opacity: .26; filter: saturate(.8) sepia(.12); }
+.s-hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 38%, transparent), var(--c-canvas) 96%); }
+/* фото бизнеса крупно в левой колонке: владелец узнаёт своё место с первого экрана */
+.s-hero__photo { margin: 30px 0 0; }
+.s-hero__photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r); border: 1px solid var(--hair); }
+.s-hero__photo figcaption { margin-top: 8px; font-size: .84rem; color: var(--c-ink-soft); }
+.s-eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent-deep, var(--c-accent)); margin-bottom: 16px; }
+.s-hero h1 { font-size: calc(clamp(2.1rem, 4.4vw, 3.7rem) * var(--h1k, 1)); overflow-wrap: break-word; hyphens: auto; }
+.s-lead { margin-top: 18px; font-size: 1.12rem; color: var(--c-ink-soft); max-width: 32em; }
+.s-ticks { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 12px; }
+.s-ticks li { position: relative; padding-left: 34px; font-weight: 700; line-height: 1.35; }
+.s-ticks li::before { content: ""; position: absolute; left: 0; top: .1em; width: 22px; height: 22px; border-radius: 6px; background: var(--c-accent); }
+.s-ticks li::after { content: ""; position: absolute; left: 7px; top: calc(.1em + 5px); width: 6px; height: 10px; border: solid var(--c-accent-ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.s-rating { margin-top: 26px; font-size: .92rem; color: var(--c-ink-soft); }
+.s-rating b { color: var(--c-ink); font-size: 1.1rem; }
+
+/* виджет */
+.s-hero__widget { position: sticky; top: 76px; }
+.s-widget { background: var(--c-surface); border-radius: var(--r); padding: 24px; box-shadow: var(--shadow); display: grid; gap: 18px; border: 1px solid var(--hair); }
+.s-widget__title { font-size: 1.45rem; }
+.s-widget legend, .s-range label { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-ink-soft); margin-bottom: 8px; padding: 0; }
+.s-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.s-chips--col { flex-direction: column; flex-wrap: nowrap; }
+.s-chip { position: relative; display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--hair);
+  cursor: pointer; font-size: .92rem; font-weight: 700; transition: border-color .15s ease, background-color .15s ease; }
+.s-chip--row { justify-content: space-between; }
+.s-chip--row b { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.s-chip--row b small { font-weight: 400; color: var(--c-ink-soft); }
+.s-chip__p { font-weight: 400; font-size: .8rem; color: var(--c-ink-soft); white-space: nowrap; }
+.s-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.s-chip:has(input:checked) { border-color: var(--c-accent); background: var(--tint); }
+.s-chip:has(input:focus-visible) { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+.s-chip[aria-disabled="true"] { opacity: .4; cursor: default; }
+.s-check { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: .92rem; cursor: pointer; }
+.s-check input { width: 20px; height: 20px; accent-color: var(--c-accent); }
+.s-check b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.s-range { display: grid; gap: 6px; }
+.s-range label { display: flex; justify-content: space-between; margin: 0; }
+.s-range label b { color: var(--c-ink); font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; font-variant-numeric: tabular-nums; }
+.s-range input { width: 100%; accent-color: var(--c-accent); height: 28px; }
+.s-total { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--hair); }
+.s-total span { color: var(--c-ink-soft); font-weight: 700; }
+.s-total b { font: 700 1.9rem/1 var(--f-display); font-variant-numeric: tabular-nums; color: var(--c-accent); }
+
+/* сообщение-превью: пузырь чата */
+.s-bubble { position: relative; background: var(--tint); border-radius: 14px 14px 4px 14px; padding: 12px 14px; margin-left: 18px; }
+.s-bubble__label { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-ink-soft); margin-bottom: 4px; }
+.s-bubble p { font-size: .93rem; line-height: 1.45; }
+.s-send { display: flex; gap: 8px; }
+.s-send__note { font-size: .82rem; color: var(--c-accent-deep, var(--c-accent)); }
+.s-demo { font-size: .78rem; color: var(--c-ink-soft); }
+
+/* секции */
+.s-section { padding: clamp(56px, 8vw, 96px) 0 0; }
+.s-section__head { display: grid; gap: 10px; margin-bottom: 28px; max-width: 46em; }
+.s-section__head h2 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); }
+.s-section__head p { color: var(--c-ink-soft); }
+.s-note { margin-top: 16px; font-size: .88rem; color: var(--c-ink-soft); max-width: 52em; }
+
+.s-incl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.s-incl > div { background: var(--c-surface); border-radius: var(--r); padding: 26px; border: 1px solid var(--hair); }
+.s-incl > div:first-child { background: var(--tint); border-color: transparent; }
+.s-incl h3 { font-size: 1.25rem; margin-bottom: 14px; }
+.s-incl ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+
+.s-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px 56px; }
+.s-board__title { font: 700 .8rem var(--f-text); letter-spacing: .1em; text-transform: uppercase; color: var(--c-ink-soft); margin: 6px 0; }
+.s-board__list { list-style: none; margin: 0; padding: 0; }
+.s-board__row { display: flex; align-items: baseline; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--hair); }
+.s-board__name { font-weight: 700; }
+.s-board__name em { display: block; font-style: normal; font-size: .84rem; color: var(--c-ink-soft); font-weight: 400; }
+.s-board__dots { flex: 1; border-bottom: 1px dotted var(--hair); transform: translateY(-4px); }
+.s-board__price { font: 700 1.15rem/1 var(--f-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.s-board__price small { font: 400 .78rem var(--f-text); color: var(--c-ink-soft); }
+
+.s-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 14px; }
+.s-steps__item { background: var(--c-surface); border-radius: var(--r); padding: 22px; border: 1px solid var(--hair); }
+.s-steps__n { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 8px; background: var(--c-accent); color: var(--c-accent-ink); font: 700 .85rem var(--f-text); }
+.s-steps h3 { font-size: 1.2rem; margin-top: 14px; overflow-wrap: anywhere; hyphens: auto; }
+.s-steps__item { min-width: 0; }
+.s-steps p { margin-top: 8px; color: var(--c-ink-soft); font-size: .95rem; }
+
+.s-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: clamp(56px, 8vw, 96px); }
+.s-photos figure { margin: 0; }
+.s-photos img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r); }
+.s-photos figcaption { font-size: .82rem; color: var(--c-ink-soft); margin-top: 8px; }
+
+.s-promises { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.s-promises li { border-radius: var(--r); padding: 24px; background: var(--c-surface); border-left: 4px solid var(--c-accent); display: grid; gap: 8px; align-content: start; }
+.s-promises h3 { font-size: 1.2rem; }
+.s-promises p { color: var(--c-ink-soft); font-size: .95rem; }
+
+.s-reviews { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.s-reviews li { background: var(--c-surface); border-radius: var(--r); padding: 24px; display: grid; gap: 14px; align-content: start; border: 1px solid var(--hair); }
+.s-reviews blockquote { margin: 0; font-size: 1.02rem; }
+.s-reviews__who { font-size: .85rem; color: var(--c-ink-soft); }
+.s-section__head--reviews { max-width: none; }
+.s-reviews__rating { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; color: var(--c-ink-soft); font-size: .95rem; }
+.s-reviews__num { font-weight: 700; font-size: 1.4rem; color: var(--c-ink); }
+.s-reviews__stars { --r: 5; display: inline-block; width: 5em; height: 1em; font-size: .95rem; line-height: 1; letter-spacing: .05em; white-space: nowrap; color: color-mix(in srgb, var(--c-ink) 18%, transparent); position: relative; }
+.s-reviews__stars::before { content: "★★★★★"; }
+.s-reviews__stars::after { content: "★★★★★"; position: absolute; inset: 0; width: calc(var(--r) / 5 * 100%); overflow: hidden; color: var(--c-accent); }
+.s-reviews__all { color: var(--c-ink); text-underline-offset: 3px; }
+.s-reviews__all:hover { color: var(--c-accent-deep, var(--c-accent)); }
+
+.s-faq { display: grid; gap: 10px; max-width: 860px; }
+.s-faq details { background: var(--c-surface); border-radius: 8px; border: 1px solid var(--hair); }
+.s-faq summary { cursor: pointer; list-style: none; padding: 18px 52px 18px 20px; font-weight: 700; position: relative; }
+.s-faq summary::-webkit-details-marker { display: none; }
+.s-faq summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font: 700 1.4rem/1 var(--f-display); color: var(--c-accent); }
+.s-faq details[open] summary::after { content: "–"; }
+.s-faq details p { padding: 0 20px 18px; color: var(--c-ink-soft); }
+
+.s-contacts { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; background: var(--tint); border-radius: var(--r); padding: clamp(22px, 4vw, 40px); align-items: center; }
+.s-contacts dl { margin: 0; display: grid; gap: 14px; }
+.s-contacts dl div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.s-contacts dt { color: var(--c-ink-soft); font-size: .9rem; }
+.s-contacts dd { margin: 0; font-weight: 700; }
+.s-contacts dd a { text-decoration: none; }
+.s-contacts__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.s-foot { max-width: var(--wrap); margin: clamp(56px, 8vw, 96px) auto 0; padding: 22px var(--gut) 40px; border-top: 1px solid var(--hair);
+  display: flex; justify-content: space-between; gap: 16px; font-size: .85rem; color: var(--c-ink-soft); flex-wrap: wrap; }
+.s-dock { display: none; }
+.s-slot { border-bottom: 1px dashed currentColor; opacity: .75; white-space: nowrap; }
+
+
+@media (max-width: 960px) {
+  .s-hero { grid-template-columns: 1fr; }
+  .s-hero__widget { position: static; }
+  .s-hero__bg { height: 420px; }
+  .s-hero__photo { display: none; }
+  .s-incl, .s-contacts { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; padding-bottom: 76px; }
+  .s-bar__tel { display: none; }
+  .s-bar { gap: 10px; }
+  .s-bar__brand { font-size: 1rem; overflow: hidden; text-overflow: ellipsis; }
+  .s-bar .s-btn--sm { white-space: nowrap; font-size: .78rem; padding: 0 .8em; flex-shrink: 0; }
+  .s-widget { padding: 18px; }
+  .s-steps { grid-template-columns: 1fr; }
+  .s-photos { grid-template-columns: 1fr 1fr; }
+  .s-photos figure:first-child { grid-column: 1 / -1; }
+  .s-photos figure:first-child img { aspect-ratio: 16 / 10; }
+  .s-contacts dl div { grid-template-columns: 1fr; gap: 2px; }
+  .s-send { flex-direction: column; }
+  .s-dock { display: flex; gap: 8px; position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--c-canvas) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -1px 0 var(--hair); }
+  .s-dock .s-btn { flex: 1; min-height: 48px; font-size: .88rem; padding: 0 .9em; white-space: nowrap; }
+  .s-dock .s-btn:first-child { flex: 1.7; }
+}
+
+</style>
+</head>
+<body id="top" data-wa="79645721000" data-tg="Tutsi_ZOOgroom">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Зоостудия Тутси · груминг</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79645721000">+7 (964) 572-10-00</a>
+    <a class="s-btn s-btn--sm" href="#widget">Записаться</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Зоостудия Тутси · груминг · Красногорск, Опалиха</p>
+      <h1>Стрижём собак и кошек в Опалихе так, что хозяева возвращаются годами</h1>
+      <p class="s-lead">Студия на ул. Мира, 23 - рядом со станцией МЦД Опалиха. Мастер Оксана: о ней в отзывах пишут «лучший мастер груминга в Красногорске». Работаем ежедневно с 10:00 до 20:00.</p>
+      <ul class="s-ticks"><li>Награда «Хорошее место 2026» на Яндекс.Картах</li><li>Рейтинг 5,0 - 85 отзывов, все оценки пять звёзд</li><li>Запись онлайн без звонков: выбрали время - сообщение ушло</li></ul>
+      <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 85 отзывов</p>
+      <figure class="s-hero__photo"><img src="assets/hero.jpg" alt="Кот после груминга в Зоостудии Тутси в Красногорске" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="10:00,11:00,12:00,13:00,14:00,15:00,16:00,17:00,18:00,19:00" data-message="Здравствуйте! Хочу записаться в Зоостудию Тутси: {услуга}, {день} в {время}. Питомца опишу ниже." onsubmit="return false">
+      <h2 class="s-widget__title">Запись на груминг</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col">
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Чихуахуа (экспресс-вычес)" data-price="2500" checked><span>Чихуахуа (экспресс-вычес)</span><b>2 500 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Французский бульдог" data-price="2900"><span>Французский бульдог</span><b>2 900 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Йоркширский терьер" data-price="3000"><span>Йоркширский терьер</span><b>3 000 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Кошки до 6 кг (комплекс)" data-price="3200"><span>Кошки до 6 кг (комплекс)</span><b>3 200 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Шпиц" data-price="3400"><span>Шпиц</span><b>3 400 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="5" data-name="Корги" data-price="3700"><span>Корги</span><b>3 700 ₽</b></label>
+          <label class="s-chip s-chip--row"><input type="radio" name="svc" value="6" data-name="Мейн-кун от 6 кг" data-price="4000"><span>Мейн-кун от 6 кг</span><b>4 000 ₽</b></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="whatsapp" href="#">Записаться в WhatsApp</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
+      </div>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован - вставьте его в чат.</p>
+      <p class="s-demo">Демо-сайт: цены - с карточки на Яндекс.Картах, слоты для примера.</p>
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img src="assets/hero.jpg" alt="" decoding="async" fetchpriority="high"></figure>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Что входит в комплекс</h2></header>
+    <div class="s-incl">
+      <div><h3>Комплексная стрижка</h3><ul><li>Мытьё профессиональной косметикой и сушка</li><li>Вычёс колтунов и линяющей шерсти</li><li>Стрижка по породе или по вашему желанию</li><li>Когти, уши и глаза - по завершении</li></ul></div>
+      <div><h3>Отдельно, если нужно</h3><ul><li>Экспресс-вычес для линяющих</li><li>Разбор колтунов без полной стрижки</li><li>Чистка зубов специальной пастой</li><li>Подбривание подушек лап</li></ul></div>
+    </div>
+  </section>
+
+  <section class="s-section" id="prices">
+    <header class="s-section__head"><h2>Услуги и цены</h2><p>Цены - из вкладки «Товары и услуги» карточки студии на Яндекс.Картах (обновлено 15 декабря). Точную стоимость под вашего питомца назовут по телефону.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Мелкие собаки</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Чихуахуа (экспресс-вычес)</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Пинчер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Чихуахуа (стрижка)</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Джек-рассел</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Французский бульдог</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мопс</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Пти-брабансон</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Йоркширский терьер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Папильон</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ши-тцу</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мальтезе</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Бивер-йорк</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 200 ₽</span></li>
+      </ul>
+    </div><div class="s-board__group">
+      <h3 class="s-board__title">Средние собаки</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Шпиц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Цвергшнауцер (стрижка)</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Вест-хайленд-уайт-терьер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Сиба-ину</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Бигль</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Той пудель</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Такса жесткошерстная</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Брюссельский и бельгийский гриффон</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Корги</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Метисы до 15 кг</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Карликовый пудель</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Доберман</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 500 ₽</span></li>
+      </ul>
+    </div><div class="s-board__group">
+      <h3 class="s-board__title">Крупные собаки</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Лабрадор</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Хаски</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Золотистый ретривер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Акита-ину</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 500 ₽</span></li>
+      </ul>
+    </div><div class="s-board__group">
+      <h3 class="s-board__title">Кошки</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Кошки до 6 кг<em>комплекс «Вычес линяющей шерсти»</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мейн-кун до 6 кг и кошки выше 6 кг</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мейн-кун от 6 кг</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 000 ₽</span></li>
+      </ul>
+    </div><div class="s-board__group">
+      <h3 class="s-board__title">Отдельные услуги</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Чистка ушей и глаз</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">250 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Чистка зубов специальной пастой</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">300 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Подбривание подушек лап</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стрижка когтей у кошки</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Разбор колтунов<em>цена от</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стрижка и полировка когтей у собаки</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">600 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-demo">Демо-сайт: цены с карточки на Яндекс.Картах, при передаче сайта студии обновим под её актуальный прайс.</p>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Визит по шагам</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Выбираете услугу и время</h3><p>Прямо на сайте - сообщение с записью уйдёт в один клик, звонить не нужно.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Приезжаете на ул. Мира, 23</h3><p>Рядом со станцией МЦД Опалиха, работаем без выходных с 10:00 до 20:00.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Моем, вычёсываем, стрижём</h3><p>Можно остаться рядом с питомцем - хозяев пускают в зал.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Забираете ухоженного питомца</h3><p>Когти, уши и глаза по завершении - в комплексе уже учтены.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">05</span><h3>Напомним о следующем визите</h3><p>Стрижка держится неделями: запишем на поддержку заранее.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos" aria-label="Фото студии">
+    <figure><img src="assets/photo-1.jpg" alt="Чёрный пудель после груминга в Зоостудии Тутси" loading="lazy" decoding="async"><figcaption>Пудель: модельная стрижка и бантик</figcaption></figure>
+    <figure><img src="assets/photo-2.jpg" alt="Щенок мальтипу после первого груминга в Зоостудии Тутси" loading="lazy" decoding="async"><figcaption>Щенки приучаются к процедурам с первых визитов</figcaption></figure>
+    <figure><img src="assets/photo-3.jpg" alt="Шпиц после стрижки на столе грумера в Зоостудии Тутси" loading="lazy" decoding="async"><figcaption>Шпиц после стрижки - хвост с бантиком</figcaption></figure>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Что обещаем</h2></header>
+    <ul class="s-promises">
+      <li><h3>Хозяину - присутствовать можно</h3><p>В отзывах пишут: разрешили остаться с питомцем при первом визите. Психику животного не травмируем.</p></li>
+      <li><h3>Щенков приучаем к процедурам</h3><p>«Ещё щенком мою собачку приучивают ко всем процедурам» - так пишут хозяева цвергшнауцеров.</p></li>
+      <li><h3>Бережно с тревожными</h3><p>Даже собаки, которые боятся фена и компрессора, уходят спокойными - хозяева удивляются.</p></li>
+      <li><h3>Запись без звонков</h3><p>Выбрали услугу, день и время на сайте - сообщение ушло в WhatsApp или Telegram.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">85 отзывов</span></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Несколько лет стрижёмся у Оксаны. Это лучший мастер груминга в Красногорске. Мне есть с чем сравнить. Работает в "Зоосалон Тутси". Уютно, чисто. Всегда доброжелательна, небезразлична. Относится к питомцу как к своему.»</blockquote><p class="s-reviews__who">Жанна Р. · 15 октября 2025</p></li>
+      <li><blockquote>«Первый раз собака была в груминг салоне. Она у меня очень тревожится любых манипуляций, но тут позволила и остричь когти, и вычесать, и вымыть, и, самое страшное для нее, продуть и просушить шерсть мощным компрессором. Я не ожидал, что все пройдет так спокойно.»</blockquote><p class="s-reviews__who">Артем Ермаков · 30 июня</p></li>
+      <li><blockquote>«Уже регулярно хожу сюда со своей собачкой-цвергом и очень-очень довольна! Мастер просто замечательная, видно как любит животных и как чутко к ним относится. Какое внимание к комфорту питомца, ещё щенком мою собачку приучивают ко всем процедурам.»</blockquote><p class="s-reviews__who">Лена Хилюшкина · 21 августа</p></li>
+    </ul>
+    <p class="s-note">Отзывы - дословно с карточки на Яндекс.Картах.</p>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq">
+      <details><summary>Можно ли остаться с питомцем при груминге?</summary><p>Да, хозяев пускают в зал - так пишут в отзывах о первых визитах. Мастер работает спокойно, без спешки.</p></details>
+      <details><summary>Как записаться без звонков?</summary><p>Выберите услугу, день и время в виджете на сайте - сообщение уйдёт в WhatsApp или Telegram, мастер подтвердит.</p></details>
+      <details><summary>Сколько длится комплекс?</summary><p>Зависит от породы и состояния шерсти: обычно 1,5-3 часа. Точное время назовут при записи.</p></details>
+      <details><summary>Как добраться?</summary><p>ул. Мира, 23 в мкр. Опалиха - рядом со станцией МЦД Опалиха, подъезд со стороны остановок.</p></details>
+    </div>
+  </section>
+
+  <section class="s-section s-final" id="contacts">
+    <header class="s-section__head"><h2>Запишитесь - и приходите</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>Красногорск, мкр. Опалиха, ул. Мира, 23</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 10:00-20:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79645721000">+7 (964) 572-10-00</a></dd></div>
+        <div><dt>Мессенджеры</dt><dd><a href="https://t.me/Tutsi_ZOOgroom" rel="noopener">Telegram @Tutsi_ZOOgroom</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Записаться на груминг</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="whatsapp" href="#">WhatsApp</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Зоостудия Тутси · Красногорск, Опалиха</p><p>Груминг для собак и кошек: стрижки, экспресс-линька, когти и уши</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79645721000">Позвонить</a></nav>
+<script>
+/* Демо «Природный» (по образцу VS-45): шапка, мессенджеры, онлайн-запись. Без библиотек, без анимаций. */
+(() => {
+  const body = document.body;
+
+  // шапка: тень после прокрутки
+  const bar = document.querySelector("[data-s-bar]");
+  const onScroll = () => bar && bar.classList.toggle("is-scrolled", scrollY > 8);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // ---- сообщение в мессенджер
+  const brand = (document.querySelector(".s-bar__brand") || {}).textContent || "";
+  let message = "Здравствуйте! Пишу с сайта «" + brand.trim() + "».";
+  const bubble = document.querySelector("[data-s-bubble]");
+  const setMessage = (t) => { message = t; if (bubble) bubble.textContent = t; };
+  const digits = (s) => String(s).replace(/\D/g, "");
+  document.addEventListener("click", async (e) => {
+    const a = e.target.closest("[data-s-msg]"); if (!a) return;
+    e.preventDefault();
+    const kind = a.dataset.sMsg;
+    const showNote = () => {
+      const note = a.closest("form, .s-contacts")?.parentElement?.querySelector("[data-s-copied]") || document.querySelector("[data-s-copied]");
+      if (note) { note.hidden = false; setTimeout(() => (note.hidden = true), 4000); }
+    };
+    if (kind === "whatsapp") {
+      const n = body.dataset.wa || "";
+      window.open("https://wa.me/" + digits(n) + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+      return;
+    }
+    try { await navigator.clipboard.writeText(message); } catch (_) {}
+    showNote();
+    if (kind === "telegram") {
+      const tg = body.dataset.tg || "";
+      const user = String(tg).replace(/^@|https?:\/\/t\.me\//g, "");
+      if (user) window.open("https://t.me/" + user, "_blank", "noopener");
+    }
+  });
+
+  // неразрывные пробелы: сумма не рвётся переносом
+  const rub = (n) => Math.round(n).toLocaleString("ru-RU").replace(/[  ]/g, " ") + " ₽";
+
+  // ---- онлайн-запись
+  const booking = document.querySelector("[data-s-booking]");
+  if (booking) {
+    const daysBox = booking.querySelector("[data-s-days]"), timesBox = booking.querySelector("[data-s-times]");
+    const closed = (booking.dataset.closed || "").split(",").filter(Boolean).map(Number);
+    const slots = (booking.dataset.slots || "").split(",").filter(Boolean);
+    const wd = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"], mon = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+    const today = new Date(); let made = 0;
+    for (let i = 0; made < +booking.dataset.days && i < 21; i++) {
+      const d = new Date(today); d.setDate(today.getDate() + i);
+      if (closed.includes(d.getDay())) continue;
+      const label = i === 0 ? "Сегодня" : i === 1 ? "Завтра" : wd[d.getDay()] + ", " + d.getDate() + " " + mon[d.getMonth()];
+      const full = (i < 2 ? label.toLowerCase() + ", " : "") + wd[d.getDay()] + " " + d.getDate() + " " + mon[d.getMonth()];
+      daysBox.insertAdjacentHTML("beforeend", `<label class="s-chip"><input type="radio" name="day" value="${made}" data-full="${full}"${made === 0 ? " checked" : ""}><span>${label}</span></label>`);
+      made++;
+    }
+    const drawTimes = () => {
+      const first = daysBox.querySelector("input:checked")?.value === "0";
+      const nowH = today.getHours() + today.getMinutes() / 60;
+      timesBox.innerHTML = "";
+      let firstFree = true;
+      slots.forEach((t) => {
+        const [h, m] = t.split(":").map(Number); const past = first && h + m / 60 <= nowH + 1;
+        timesBox.insertAdjacentHTML("beforeend", `<label class="s-chip"${past ? ' aria-disabled="true"' : ""}><input type="radio" name="time" value="${t}"${past ? " disabled" : firstFree ? " checked" : ""}><span>${t}</span></label>`);
+        if (!past) firstFree = false;
+      });
+      if (firstFree) timesBox.insertAdjacentHTML("beforeend", `<p class="s-demo">На сегодня окна закончились - выберите другой день.</p>`);
+    };
+    const update = () => {
+      const s = booking.querySelector("input[name=svc]:checked"), d = daysBox.querySelector("input:checked"), t = timesBox.querySelector("input:checked");
+      const price = s && s.dataset.price ? " (" + (s.dataset.from ? "от " : "") + rub(+s.dataset.price) + ")" : "";
+      setMessage(booking.dataset.message.replace("{услуга}", s ? s.dataset.name + price : "").replace("{день}", d ? d.dataset.full : "").replace("{время}", t ? t.value : "время уточню"));
+    };
+    daysBox.addEventListener("change", () => { drawTimes(); update(); });
+    booking.addEventListener("change", update);
+    drawTimes();
+    if (!timesBox.querySelector("input:not([disabled])")) { const next = daysBox.querySelectorAll("input")[1]; if (next) { next.checked = true; drawTimes(); } }
+    update();
+  }
+})();
+
+</script>
+</body>
+</html>
