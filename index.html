@@ -62,8 +62,8 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 .s-hero__bg img { width: 100%; height: 100%; object-fit: cover; opacity: .26; filter: saturate(.8) sepia(.12); }
 .s-hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 38%, transparent), var(--c-canvas) 96%); }
 /* фото бизнеса крупно в левой колонке: владелец узнаёт своё место с первого экрана */
-.s-hero__photo { margin: 30px 0 0; }
-.s-hero__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--tint); border-radius: var(--r); border: 1px solid var(--hair); }
+.s-hero__photo { margin: 30px 0 0; max-width: 440px; }
+.s-hero__photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--tint); border-radius: var(--r); border: 1px solid var(--hair); }
 .s-hero__photo figcaption { margin-top: 8px; font-size: .84rem; color: var(--c-ink-soft); }
 .s-eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent-deep, var(--c-accent)); margin-bottom: 16px; }
 .s-hero h1 { font-size: calc(clamp(2.1rem, 4.4vw, 3.7rem) * var(--h1k, 1)); overflow-wrap: break-word; hyphens: auto; }
@@ -202,8 +202,6 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-widget { padding: 18px; }
   .s-steps { grid-template-columns: 1fr; }
   .s-photos { grid-template-columns: 1fr 1fr; }
-  .s-photos figure:first-child { grid-column: 1 / -1; }
-  .s-photos figure:first-child img { aspect-ratio: 16 / 10; }
   .s-contacts dl div { grid-template-columns: 1fr; gap: 2px; }
   .s-send { flex-direction: column; }
   .s-dock { display: flex; gap: 8px; position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
